@@ -1,0 +1,299 @@
+<!DOCTYPE html>
+<html lang="lv">
+  <head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>DIZAINA GALDI | Koka mēbeles pēc pasūtījuma</title>
+    <!-- Tailwind CSS CDN -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    <!-- Google Fonts: Plus Jakarta Sans, Work Sans -->
+    <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@700;800&family=Work+Sans:wght@400;500;600&display=swap" rel="stylesheet">
+    <!-- GSAP CDN -->
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/gsap.min.js"></script>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/ScrollTrigger.min.js"></script>
+    <style>
+      html {
+        font-family: 'Work Sans', system-ui, sans-serif;
+      }
+      h1, h2, h3, h4 {
+        font-family: 'Plus Jakarta Sans', system-ui, sans-serif;
+      }
+      img {
+        filter: contrast(1.02) brightness(0.98);
+      }
+    </style>
+  </head>
+  <body class="bg-gray-50 text-gray-900 scroll-smooth">
+    <!-- HEADER/NAV -->
+    <header class="sticky top-0 z-30 bg-gray-50/90 backdrop-blur supports-[backdrop-filter]:bg-gray-50/80">
+      <div class="max-w-7xl mx-auto px-6 lg:px-8 flex items-center justify-between py-3">
+        <a href="/" class="flex items-center gap-3">
+          <img src="https://static.wixstatic.com/media/c6655a_a279a359d34d421fa01eef2ae1b7208e%7Emv2.jpg" 
+               alt="DIZAINA GALDI, koka mēbeles pēc pasūtījuma"
+               class="h-8 w-auto rounded-xl object-cover">
+          <span class="text-xl font-extrabold tracking-tight" style="font-family: 'Plus Jakarta Sans', sans-serif;">DIZAINA GALDI</span>
+        </a>
+        <nav class="hidden md:flex items-center gap-8 text-sm font-semibold">
+          <a href="#par" class="hover:text-indigo-600 transition">Par mums</a>
+          <a href="#pakalpojumi" class="hover:text-indigo-600 transition">Pakalpojumi</a>
+          <a href="#atsauksmes" class="hover:text-indigo-600 transition">Atsauksmes</a>
+          <a href="#kontakti" class="hover:text-indigo-600 transition">Kontakti</a>
+        </nav>
+        <a href="#kontakti" class="md:hidden inline-flex items-center rounded-md px-4 py-2.5 bg-indigo-600 text-white text-sm font-semibold shadow-sm hover:bg-indigo-700 transition">Sazināties</a>
+      </div>
+    </header>
+    <!-- HERO -->
+    <section class="relative">
+      <div class="absolute inset-0">
+        <img src="img_0.jpg" alt="Koka galds ar moderna dizaina akcentiem" class="w-full min-h-[500px] object-cover rounded-none brightness-[.87] contrast-105">
+        <div class="absolute inset-0 bg-gray-900/60"></div>
+      </div>
+      <div class="relative z-10 flex flex-col justify-center items-center text-center min-h-[500px] max-w-7xl mx-auto px-6 lg:px-8">
+        <h1 class="text-white text-5xl sm:text-6xl lg:text-7xl font-extrabold tracking-tight drop-shadow mb-6 heroanim">
+          Koka mēbeles pēc pasūtījuma
+        </h1>
+        <p class="text-lg sm:text-xl text-stone-100 mb-8 max-w-xl mx-auto heroanim">
+          Individuāla pieeja, kvalitāte un izcils dizains jūsu mājoklim vai biznesam. Ražots Rīgā ar meistaru rokām.
+        </p>
+        <a href="#pakalpojumi" class="rounded-md px-6 py-3 bg-indigo-600 text-white text-base font-semibold shadow-sm hover:bg-indigo-700 transition heroanim">Skatīt pakalpojumus</a>
+      </div>
+    </section>
+
+    <!-- About/Features -->
+    <section id="par" class="bg-gray-100 py-20">
+      <div class="max-w-7xl mx-auto px-6 lg:px-8 grid lg:grid-cols-2 gap-12 items-center">
+        <div class="aboutanim order-2 lg:order-1">
+          <h2 class="text-3xl sm:text-4xl font-bold mb-4">
+            Par <span class="text-indigo-600">DIZAINA GALDI</span>
+          </h2>
+          <p class="text-lg text-gray-700 mb-6">
+            DIZAINA GALDI specializējas izsmalcinātu un izturīgu koka mēbeļu ražošanā pēc individuāla pasūtījuma. Mūsu meistari nodrošina augstāko kvalitāti, pielāgojoties katra klienta vajadzībām un vīzijai.
+          </p>
+          <ul class="space-y-3 text-base text-gray-800">
+            <li class="flex items-start">
+                <span class="inline-block mt-1 mr-3 text-indigo-600"><svg class="w-5 h-5" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path d="M5 13l4 4L19 7"/></svg></span>
+                Individuāls dizains un risinājumi
+            </li>
+            <li class="flex items-start">
+                <span class="inline-block mt-1 mr-3 text-indigo-600"><svg class="w-5 h-5" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path d="M5 13l4 4L19 7"/></svg></span>
+                Ilgtspējīgi materiāli un tehnoloģijas
+            </li>
+            <li class="flex items-start">
+                <span class="inline-block mt-1 mr-3 text-indigo-600"><svg class="w-5 h-5" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path d="M5 13l4 4L19 7"/></svg></span>
+                Pieredzējušu meistaru komanda Rīgā
+            </li>
+          </ul>
+        </div>
+        <div class="aboutanim order-1 lg:order-2">
+          <img src="https://static.wixstatic.com/media/c6655a_a279a359d34d421fa01eef2ae1b7208e~mv2.jpg" alt="Koka galdi ražotnē" class="w-full h-72 lg:h-96 object-cover rounded-xl shadow-md">
+        </div>
+      </div>
+    </section>
+
+    <!-- Services -->
+    <section id="pakalpojumi" class="bg-stone-50 py-20">
+      <div class="max-w-7xl mx-auto px-6 lg:px-8 grid lg:grid-cols-2 gap-12 items-center">
+        <div class="servicesanim">
+          <img src="img_1.jpg" alt="Individuāla galdniecība" class="w-full h-72 lg:h-96 object-cover rounded-xl shadow-md">
+        </div>
+        <div class="servicesanim">
+          <h2 class="text-3xl sm:text-4xl font-bold mb-4">
+            Pakalpojumi un <span class="text-indigo-600">Risinājumi</span>
+          </h2>
+          <p class="text-lg text-gray-700 mb-6">
+            Piedāvājam plašu koka izstrādājumu klāstu pēc pasūtījuma gan privātpersonām, gan uzņēmumiem:
+          </p>
+          <ul class="space-y-3 text-base text-gray-800">
+            <li class="flex items-start">
+                <span class="inline-block mt-1 mr-3 text-indigo-600">
+                  <svg class="w-5 h-5" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path d="M5 13l4 4L19 7"/></svg>
+                </span>
+                Galdi: birojiem, ēdamistabām, konferencēm
+            </li>
+            <li class="flex items-start">
+              <span class="inline-block mt-1 mr-3 text-indigo-600">
+                <svg class="w-5 h-5" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path d="M5 13l4 4L19 7"/></svg>
+              </span>
+              Plaukti, skapīši un virsmas
+            </li>
+            <li class="flex items-start">
+                <span class="inline-block mt-1 mr-3 text-indigo-600">
+                  <svg class="w-5 h-5" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path d="M5 13l4 4L19 7"/></svg>
+                </span>
+                Koka interjera elementi un nestandarta mēbeles
+            </li>
+          </ul>
+          <a href="#kontakti" class="mt-7 inline-block rounded-md px-4 py-2.5 bg-indigo-600 text-white text-sm font-semibold shadow-sm hover:bg-indigo-700 transition">Uzdot jautājumu</a>
+        </div>
+      </div>
+    </section>
+
+    <!-- Stats / Testimonials -->
+    <section id="atsauksmes" class="bg-gray-100 py-20">
+      <div class="max-w-7xl mx-auto px-6 lg:px-8">
+        <div class="lg:grid lg:grid-cols-2 gap-12 items-center">
+          <div class="statsanim mb-12 lg:mb-0">
+            <h2 class="text-3xl sm:text-4xl font-bold mb-6">Mūsu <span class="text-indigo-600">sasniegumi</span></h2>
+            <div class="grid grid-cols-2 gap-6 mb-8">
+              <div>
+                <div class="text-3xl sm:text-4xl font-extrabold text-gray-900">180+</div>
+                <p class="text-sm text-gray-700">Veiksmīgi projekti</p>
+              </div>
+              <div>
+                <div class="text-3xl sm:text-4xl font-extrabold text-gray-900">15 gadi</div>
+                <p class="text-sm text-gray-700">Pieredze un attīstība</p>
+              </div>
+              <div>
+                <div class="text-3xl sm:text-4xl font-extrabold text-gray-900">100%</div>
+                <p class="text-sm text-gray-700">Klientu apmierinātība</p>
+              </div>
+              <div>
+                <div class="text-3xl sm:text-4xl font-extrabold text-gray-900">Rīga</div>
+                <p class="text-sm text-gray-700">Ražots Latvijā</p>
+              </div>
+            </div>
+            <a href="#par" class="inline-block rounded-md px-4 py-2.5 bg-indigo-600 text-white text-sm font-semibold shadow-sm hover:bg-indigo-700 transition">Par mūsu darbu</a>
+          </div>
+          <div class="statsanim">
+            <div class="bg-white/90 rounded-xl p-8 shadow grid gap-6">
+              <blockquote class="flex items-start gap-4">
+                <span class="block text-indigo-600 mt-1"><svg class="w-7 h-7" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path d="M9 21H5a2 2 0 01-2-2v-7a2 2 0 012-2h4m0 11v-11m0 11h8a2 2 0 002-2v-7a2 2 0 00-2-2h-4m0 11v-11"/></svg></span>
+                <p class="italic text-base text-gray-800">"Lieliska individuāla pieeja un nevainojama kvalitāte. Mūsu biroja galdi uzreiz mainīja telpas sajūtu – rekomendēju!"</p>
+              </blockquote>
+              <div class="flex items-center gap-2">
+                <div class="h-9 w-9 rounded-full bg-gray-200 flex items-center justify-center text-gray-700 font-bold">A.K.</div>
+                <span class="text-sm text-gray-600">Antra, uzņēmuma vadītāja</span>
+              </div>
+              <hr class="border-gray-200">
+              <blockquote class="flex items-start gap-4">
+                <span class="block text-indigo-600 mt-1"><svg class="w-7 h-7" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path d="M9 21H5a2 2 0 01-2-2v-7a2 2 0 012-2h4m0 11v-11m0 11h8a2 2 0 002-2v-7a2 2 0 00-2-2h-4m0 11v-11"/></svg></span>
+                <p class="italic text-base text-gray-800">"Mēbeles izgatavotas precīzi pēc mūsu vēlmēm. Sadarbība ātra un patīkama!"</p>
+              </blockquote>
+              <div class="flex items-center gap-2">
+                <div class="h-9 w-9 rounded-full bg-gray-200 flex items-center justify-center text-gray-700 font-bold">J.R.</div>
+                <span class="text-sm text-gray-600">Jānis, privātpersona</span>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Contact -->
+    <section id="kontakti" class="bg-stone-50 py-20">
+      <div class="max-w-7xl mx-auto px-6 lg:px-8 grid lg:grid-cols-2 gap-12 items-center">
+        <div class="contactanim">
+          <h2 class="text-3xl sm:text-4xl font-bold mb-4">
+            Sazinieties ar mums
+          </h2>
+          <p class="text-lg text-gray-700 mb-8">
+            Pastāstiet mums par savu ieceri vai jautājiet par individuālu piedāvājumu. Atbildēsim iespējami drīz!
+          </p>
+          <form class="grid gap-5" autocomplete="off">
+            <div>
+              <label for="vards" class="block text-sm font-medium text-gray-700">Vārds</label>
+              <input id="vards" name="vards" type="text" required class="mt-1 block w-full rounded-md border border-gray-300 bg-white/90 px-3 py-2 text-gray-900 shadow-sm focus:outline-none focus:border-indigo-600 focus:ring-1 focus:ring-indigo-600 text-sm transition">
+            </div>
+            <div>
+              <label for="epasts" class="block text-sm font-medium text-gray-700">E-pasts</label>
+              <input id="epasts" name="epasts" type="email" required class="mt-1 block w-full rounded-md border border-gray-300 bg-white/90 px-3 py-2 text-gray-900 shadow-sm focus:outline-none focus:border-indigo-600 focus:ring-1 focus:ring-indigo-600 text-sm transition">
+            </div>
+            <div>
+              <label for="zina" class="block text-sm font-medium text-gray-700">Ziņa</label>
+              <textarea id="zina" name="zina" rows="4" required class="mt-1 block w-full rounded-md border border-gray-300 bg-white/90 px-3 py-2 text-gray-900 shadow-sm focus:outline-none focus:border-indigo-600 focus:ring-1 focus:ring-indigo-600 text-sm transition"></textarea>
+            </div>
+            <button type="submit" class="rounded-md px-4 py-2.5 bg-indigo-600 text-white text-sm font-semibold shadow-sm hover:bg-indigo-700 transition">Sūtīt ziņu</button>
+          </form>
+        </div>
+        <div class="contactanim">
+          <img src="https://images.unsplash.com/photo-1515378791036-0648a3ef77b2?auto=format&fit=crop&w=700&q=80"
+            alt="Dizaina galds interjerā" class="w-full h-72 lg:h-96 object-cover rounded-xl shadow-md">
+          <div class="mt-8 space-y-2 text-base text-gray-800">
+            <div><span class="font-semibold">Tālrunis:</span> <a href="tel:+37122334455" class="hover:text-indigo-600 transition">+371 2233 4455</a></div>
+            <div><span class="font-semibold">E-pasts:</span> <a href="mailto:info@dizainagaldi.lv" class="hover:text-indigo-600 transition">info@dizainagaldi.lv</a></div>
+            <div><span class="font-semibold">Adrese:</span> Rīga, Latvija</div>
+            <div><span class="font-semibold">Seko mums:</span> 
+              <a href="#" class="inline-block ml-2 text-indigo-600 hover:underline">Instagram</a>
+              <a href="#" class="inline-block ml-2 text-indigo-600 hover:underline">Facebook</a>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="bg-gray-100 py-14 mt-8">
+      <div class="max-w-7xl mx-auto px-6 lg:px-8 grid grid-cols-2 lg:grid-cols-4 gap-8 text-sm text-gray-700">
+        <div>
+          <img src="https://static.wixstatic.com/media/c6655a_a279a359d34d421fa01eef2ae1b7208e%7Emv2.jpg"
+            alt="DIZAINA GALDI, logo" class="h-8 w-auto rounded-xl object-cover mb-4">
+          <span class="font-bold text-gray-900 block mb-2" style="font-family: 'Plus Jakarta Sans', sans-serif;">DIZAINA GALDI</span>
+          <p>Koka mēbeles pēc pasūtījuma, ražotas Latvijā ar aizrautību un pieredzi.</p>
+        </div>
+        <div>
+          <span class="font-semibold text-gray-900 block mb-3">Navigācija</span>
+          <ul class="space-y-1">
+            <li><a href="#par" class="hover:text-indigo-600 transition">Par mums</a></li>
+            <li><a href="#pakalpojumi" class="hover:text-indigo-600 transition">Pakalpojumi</a></li>
+            <li><a href="#atsauksmes" class="hover:text-indigo-600 transition">Atsauksmes</a></li>
+            <li><a href="#kontakti" class="hover:text-indigo-600 transition">Kontakti</a></li>
+          </ul>
+        </div>
+        <div>
+          <span class="font-semibold text-gray-900 block mb-3">Kontakti</span>
+          <ul class="space-y-1">
+            <li>Tālrunis: <a href="tel:+37122334455" class="hover:text-indigo-600 transition">+371 2233 4455</a></li>
+            <li>E-pasts: <a href="mailto:info@dizainagaldi.lv" class="hover:text-indigo-600 transition">info@dizainagaldi.lv</a></li>
+            <li>Rīga, Latvija</li>
+          </ul>
+        </div>
+        <div>
+          <span class="font-semibold text-gray-900 block mb-3">Sociālie tīkli</span>
+          <ul class="space-y-1">
+            <li><a href="#" class="hover:text-indigo-600 transition">Instagram</a></li>
+            <li><a href="#" class="hover:text-indigo-600 transition">Facebook</a></li>
+          </ul>
+        </div>
+      </div>
+      <div class="max-w-7xl mx-auto px-6 lg:px-8 mt-12 text-xs text-gray-400">
+        &copy; 2024 DIZAINA GALDI. Visas tiesības aizsargātas.
+      </div>
+    </footer>
+
+    <!-- GSAP Animation Script -->
+    <script>
+      document.addEventListener('DOMContentLoaded', function() {
+        gsap.utils.toArray('.heroanim').forEach(el => {
+          gsap.fromTo(el, {opacity:0, y:20}, {
+            opacity:1, y:0, duration:0.5,
+            scrollTrigger: {trigger:el, start:"top 85%", toggleActions:'play none none none'}
+          })
+        });
+        gsap.utils.toArray('.aboutanim').forEach(el => {
+          gsap.fromTo(el, {opacity:0, y:20}, {
+            opacity:1, y:0, duration:0.5,
+            scrollTrigger: {trigger:el, start:"top 85%", toggleActions:'play none none none'}
+          })
+        });
+        gsap.utils.toArray('.servicesanim').forEach(el => {
+          gsap.fromTo(el, {opacity:0, y:20}, {
+            opacity:1, y:0, duration:0.5,
+            scrollTrigger: {trigger:el, start:"top 85%", toggleActions:'play none none none'}
+          })
+        });
+        gsap.utils.toArray('.statsanim').forEach(el => {
+          gsap.fromTo(el, {opacity:0, y:20}, {
+            opacity:1, y:0, duration:0.5,
+            scrollTrigger: {trigger:el, start:"top 85%", toggleActions:'play none none none'}
+          })
+        });
+        gsap.utils.toArray('.contactanim').forEach(el => {
+          gsap.fromTo(el, {opacity:0, y:20}, {
+            opacity:1, y:0, duration:0.5,
+            scrollTrigger: {trigger:el, start:"top 85%", toggleActions:'play none none none'}
+          })
+        });
+      });
+    </script>
+  </body>
+</html>
